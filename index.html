@@ -32,6 +32,10 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 .note{font-size:.7rem;color:#64748b;margin-top:18px;padding:10px 13px;background:#f8fafc;border-radius:6px;border-left:2px solid #cbd5e1;line-height:1.6}
 .rank{color:#94a3b8;font-weight:600;font-size:.75rem}
 .product-name{max-width:320px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+th.sortable{cursor:pointer;user-select:none;position:relative;padding-right:18px}
+th.sortable::after{content:'⇅';position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:.65rem;color:#94a3b8}
+th.sortable.asc::after{content:'↑';color:#2563eb}
+th.sortable.desc::after{content:'↓';color:#2563eb}
 </style>
 </head>
 <body>
@@ -83,9 +87,9 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
           <th>Brand</th>
           <th style="text-align:right">30-Day Units</th>
           <th style="text-align:right">Seas. Multiplier</th>
-          <th style="text-align:right">12M Units</th>
-          <th style="text-align:right">12M Revenue $</th>
-          <th style="text-align:right">Rev. Share</th>
+          <th class="sortable desc" style="text-align:right" data-col="6">12M Units</th>
+          <th class="sortable desc" style="text-align:right" data-col="7">12M Revenue $</th>
+          <th class="sortable desc" style="text-align:right" data-col="8">Rev. Share</th>
         </tr>
       </thead>
       <tbody>
@@ -93,7 +97,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
           <td class="rank">1</td>
           <td><span class="product-name" title="TERRO Ant Killer Bait Stations T300B - Liquid Bait to Eliminate Ants">TERRO Ant Killer Bait Stations T300B</span></td>
           <td>B00E4GACB8</td>
-          <td>TERRO</td>
+          <td>Terro</td>
           <td class="num">117,279</td>
           <td class="num">17.25&times;</td>
           <td class="num">2,023,063</td>
@@ -113,18 +117,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
         </tr>
         <tr>
           <td class="rank">3</td>
-          <td><span class="product-name" title="Raid Ant Killer Baits, Child Resistant Bug Killer">Raid Ant Killer Baits</span></td>
-          <td>B01DIOY0S2</td>
-          <td>Raid</td>
-          <td class="num">14,483</td>
-          <td class="num">17.25&times;</td>
-          <td class="num">249,832</td>
-          <td class="num">$1,496,494</td>
-          <td class="num">2.3%</td>
-        </tr>
-        <tr>
-          <td class="rank">4</td>
-          <td><span class="product-name" title="Ortho Home Defense Max Indoor Insect Barrier">Ortho Home Defense Max Indoor Insect Barrier</span></td>
+          <td><span class="product-name" title="Ortho Home Defense Max Indoor Insect Barrier with Extended Reach">Ortho Home Defense Max Indoor Insect Barrier</span></td>
           <td>B07WHJW3FR</td>
           <td>Ortho</td>
           <td class="num">10,734</td>
@@ -134,84 +127,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
           <td class="num">6.7%</td>
         </tr>
         <tr>
-          <td class="rank">5</td>
-          <td><span class="product-name" title="Ortho Orthene Ant Killer Ant Bait, Indoor Ant Killer">Ortho Orthene Ant Killer Ant Bait</span></td>
-          <td>B0FN4M9V4N</td>
-          <td>Ortho</td>
-          <td class="num">10,512</td>
-          <td class="num">17.25&times;</td>
-          <td class="num">181,332</td>
-          <td class="num">$1,358,177</td>
-          <td class="num">2.1%</td>
-        </tr>
-        <tr>
-          <td class="rank">6</td>
-          <td><span class="product-name" title="STEM Kills Ants, Roaches And Flies: Plant-Based Active Ingredient">STEM Kills Ants, Roaches And Flies</span></td>
-          <td>B09GD81Q4S</td>
-          <td>STEM</td>
-          <td class="num">9,072</td>
-          <td class="num">17.25&times;</td>
-          <td class="num">156,492</td>
-          <td class="num">$1,139,262</td>
-          <td class="num">1.8%</td>
-        </tr>
-        <tr>
-          <td class="rank">7</td>
-          <td><span class="product-name" title="Combat Max Large Roach Killing Bait, 8 count">Combat Max Large Roach Killing Bait</span></td>
-          <td>B001ACMBJK</td>
-          <td>Combat</td>
-          <td class="num">7,794</td>
-          <td class="num">17.25&times;</td>
-          <td class="num">134,446</td>
-          <td class="num">$1,141,447</td>
-          <td class="num">1.8%</td>
-        </tr>
-        <tr>
-          <td class="rank">8</td>
-          <td><span class="product-name" title="Syngenta Advion Singular Tube Ant Gel Lure, 30g">Syngenta Advion Ant Gel Lure 30g</span></td>
-          <td>B08C3PPYSV</td>
-          <td>Syngenta</td>
-          <td class="num">7,444</td>
-          <td class="num">17.25&times;</td>
-          <td class="num">128,409</td>
-          <td class="num">$1,761,771</td>
-          <td class="num">2.8%</td>
-        </tr>
-        <tr>
-          <td class="rank">9</td>
-          <td><span class="product-name" title="TERRO T300-3SR Liquid Ant Killer - 3 Pack">TERRO T300-3SR Liquid Ant Killer 3-Pack</span></td>
-          <td>B0B3SJ8WTT</td>
-          <td>Terro</td>
-          <td class="num">6,040</td>
-          <td class="num">17.25&times;</td>
-          <td class="num">104,190</td>
-          <td class="num">$1,966,065</td>
-          <td class="num">3.1%</td>
-        </tr>
-        <tr>
-          <td class="rank">10</td>
-          <td><span class="product-name" title="Combat Max 2 in 1 Ant Bait Station, 4 Count">Combat Max 2-in-1 Ant Bait Station</span></td>
-          <td>B0CF14DZS5</td>
-          <td>Combat</td>
-          <td class="num">5,314</td>
-          <td class="num">17.25&times;</td>
-          <td class="num">91,666</td>
-          <td class="num">$508,746</td>
-          <td class="num">0.8%</td>
-        </tr>
-        <tr>
-          <td class="rank">11</td>
-          <td><span class="product-name" title="TERRO Liquid Ant Baits - T1813B - Outdoor Ready-to-Use">TERRO Liquid Ant Baits T1813B Outdoor</span></td>
-          <td>B0C3WM5G7H</td>
-          <td>TERRO</td>
-          <td class="num">5,152</td>
-          <td class="num">17.25&times;</td>
-          <td class="num">88,872</td>
-          <td class="num">$865,613</td>
-          <td class="num">1.4%</td>
-        </tr>
-        <tr>
-          <td class="rank">12</td>
+          <td class="rank">4</td>
           <td><span class="product-name" title="Syngenta Advion Ant Gel 4 tubes 30 grams each">Syngenta Advion Ant Gel 4 tubes 30g</span></td>
           <td>B00TXFE4RI</td>
           <td>Syngenta</td>
@@ -222,45 +138,133 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
           <td class="num">4.0%</td>
         </tr>
         <tr>
-          <td class="rank">13</td>
-          <td><span class="product-name" title="TERRO Ant Killer Plus Multi-Purpose Insect Control">TERRO Ant Killer Plus Multi-Purpose</span></td>
-          <td>B001B1KGCO</td>
-          <td>TERRO</td>
-          <td class="num">4,444</td>
+          <td class="rank">5</td>
+          <td><span class="product-name" title="TERRO T300-3SR Liquid Ant Killer - 3 Pack">TERRO T300-3SR Liquid Ant Killer 3-Pack</span></td>
+          <td>B0B3SJ8WTT</td>
+          <td>Terro</td>
+          <td class="num">6,040</td>
           <td class="num">17.25&times;</td>
-          <td class="num">76,659</td>
-          <td class="num">$535,846</td>
-          <td class="num">0.8%</td>
+          <td class="num">104,190</td>
+          <td class="num">$1,966,065</td>
+          <td class="num">3.1%</td>
+        </tr>
+        <tr>
+          <td class="rank">6</td>
+          <td><span class="product-name" title="Syngenta 68078 Advion Singular Tube Ant Gel Lure, 30g">Syngenta Advion Ant Gel Lure 30g</span></td>
+          <td>B08C3PPYSV</td>
+          <td>Syngenta</td>
+          <td class="num">7,444</td>
+          <td class="num">17.25&times;</td>
+          <td class="num">128,409</td>
+          <td class="num">$1,761,771</td>
+          <td class="num">2.8%</td>
+        </tr>
+        <tr>
+          <td class="rank">7</td>
+          <td><span class="product-name" title="Raid Ant Killer Baits, Child Resistant Bug Killer">Raid Ant Killer Baits</span></td>
+          <td>B01DIOY0S2</td>
+          <td>Raid</td>
+          <td class="num">14,483</td>
+          <td class="num">17.25&times;</td>
+          <td class="num">249,832</td>
+          <td class="num">$1,496,494</td>
+          <td class="num">2.3%</td>
+        </tr>
+        <tr>
+          <td class="rank">8</td>
+          <td><span class="product-name" title="Ortho Orthene Ant Killer Ant Bait, Indoor Ant Killer">Ortho Orthene Ant Killer Ant Bait</span></td>
+          <td>B0FN4M9V4N</td>
+          <td>Ortho</td>
+          <td class="num">10,512</td>
+          <td class="num">17.25&times;</td>
+          <td class="num">181,332</td>
+          <td class="num">$1,358,177</td>
+          <td class="num">2.1%</td>
+        </tr>
+        <tr>
+          <td class="rank">9</td>
+          <td><span class="product-name" title="Harris Diatomaceous Earth Crawling Insect Killer, 4lb">Harris Diatomaceous Earth Insect Killer 4lb</span></td>
+          <td>B082LRSCV8</td>
+          <td>HARRIS</td>
+          <td class="num">2,505</td>
+          <td class="num">17.25&times;</td>
+          <td class="num">43,211</td>
+          <td class="num">$1,188,302</td>
+          <td class="num">1.9%</td>
+        </tr>
+        <tr>
+          <td class="rank">10</td>
+          <td><span class="product-name" title="Combat Max Large Roach Killing Bait, 8 count">Combat Max Large Roach Killing Bait</span></td>
+          <td>B001ACMBJK</td>
+          <td>Combat</td>
+          <td class="num">7,794</td>
+          <td class="num">17.25&times;</td>
+          <td class="num">134,446</td>
+          <td class="num">$1,141,447</td>
+          <td class="num">1.8%</td>
+        </tr>
+        <tr>
+          <td class="rank">11</td>
+          <td><span class="product-name" title="STEM Kills Ants, Roaches And Flies: Plant-Based Active Ingredient">STEM Kills Ants, Roaches And Flies</span></td>
+          <td>B09GD81Q4S</td>
+          <td>STEM</td>
+          <td class="num">9,072</td>
+          <td class="num">17.25&times;</td>
+          <td class="num">156,492</td>
+          <td class="num">$1,139,262</td>
+          <td class="num">1.8%</td>
+        </tr>
+        <tr>
+          <td class="rank">12</td>
+          <td><span class="product-name" title="Amdro 100550427 Ant Killer for Outdoor Home Perimeter 24oz">Amdro Ant Killer Outdoor Home Perimeter 24oz</span></td>
+          <td>B000QDEQ7E</td>
+          <td>Amdro</td>
+          <td class="num">3,495</td>
+          <td class="num">17.25&times;</td>
+          <td class="num">60,289</td>
+          <td class="num">$1,083,393</td>
+          <td class="num">1.7%</td>
+        </tr>
+        <tr>
+          <td class="rank">13</td>
+          <td><span class="product-name" title="TERRO Liquid Ant Baits - T1813B - Outdoor Ready-to-Use">TERRO Liquid Ant Baits T1813B Outdoor</span></td>
+          <td>B0C3WM5G7H</td>
+          <td>Terro</td>
+          <td class="num">5,152</td>
+          <td class="num">17.25&times;</td>
+          <td class="num">88,872</td>
+          <td class="num">$865,613</td>
+          <td class="num">1.4%</td>
         </tr>
         <tr>
           <td class="rank">14</td>
-          <td><span class="product-name" title="Catchmaster DEFIANT Premium Liquid Ant Killer, 1-Year Supply">Catchmaster DEFIANT Premium Liquid Ant Killer</span></td>
-          <td>B0D9MTJK6W</td>
-          <td>Catchmaster</td>
-          <td class="num">4,428</td>
+          <td><span class="product-name" title="Atticus Savitri Ant Gel Bait (4 x 30 Grams) - Indoor and Outdoor">Atticus Savitri Ant Gel Bait 4x30g</span></td>
+          <td>B0BMNZBHG1</td>
+          <td>Atticus</td>
+          <td class="num">1,436</td>
           <td class="num">17.25&times;</td>
-          <td class="num">76,383</td>
-          <td class="num">$762,302</td>
+          <td class="num">24,771</td>
+          <td class="num">$792,424</td>
           <td class="num">1.2%</td>
         </tr>
         <tr>
           <td class="rank">15</td>
-          <td><span class="product-name" title="Combat Indoor and Outdoor Ant Killing Gel, 27 Gram">Combat Indoor &amp; Outdoor Ant Killing Gel</span></td>
-          <td>B000BQT5IG</td>
-          <td>Combat</td>
-          <td class="num">4,396</td>
+          <td><span class="product-name" title="Advion Ant Gel Bait, 4 Tubes x 30-Grams">Advion Ant Gel Bait 4 Tubes x 30g</span></td>
+          <td>B07XRSC5WZ</td>
+          <td>Syngenta</td>
+          <td class="num">1,117</td>
           <td class="num">17.25&times;</td>
-          <td class="num">75,831</td>
-          <td class="num">$282,091</td>
-          <td class="num">0.4%</td>
+          <td class="num">19,268</td>
+          <td class="num">$762,820</td>
+          <td class="num">1.2%</td>
         </tr>
         <tr class="total-row">
           <td colspan="4"><strong>Total (Top 15)</strong></td>
-          <td class="num">227,190</td>
+          <td class="num">217,161</td>
           <td class="num">&mdash;</td>
-          <td class="num">3,919,028</td>
-          <td class="num">$45,765,078</td>
-          <td class="num">71.7%</td>
+          <td class="num">3,746,028</td>
+          <td class="num">$47,503,407</td>
+          <td class="num">74.4%</td>
         </tr>
       </tbody>
     </table>
@@ -295,6 +299,7 @@ const UNITS   = [2539579,286333,408687,278812,364839,337219,84180,193252,135189,
 const COLORS  = ['#2563eb','#dc2626','#059669','#d97706','#7c3aed','#ea580c','#0891b2','#be185d','#4f46e5','#15803d','#94a3b8'];
 
 /* ── Revenue by Brand (Bar) ── */
+const REV_TOTAL = REVENUE.reduce((a,b) => a+b, 0);
 new Chart(document.getElementById('barChart'), {
   type: 'bar',
   data: {
@@ -311,18 +316,29 @@ new Chart(document.getElementById('barChart'), {
     maintainAspectRatio: false,
     plugins: {
       legend: {
-        display: false
+        position: 'bottom',
+        labels: {
+          font: { size: 10 }, padding: 8, boxWidth: 10, boxHeight: 10,
+          generateLabels: () => LABELS.map((label, i) => ({
+            text: label + '  $' + (REVENUE[i] >= 1e6 ? (REVENUE[i]/1e6).toFixed(1) + 'M' : (REVENUE[i]/1e3).toFixed(0) + 'K'),
+            fillStyle: COLORS[i],
+            strokeStyle: COLORS[i],
+            lineWidth: 0,
+            index: i,
+            hidden: false
+          }))
+        }
       },
       tooltip: {
         callbacks: {
-          label: ctx => ' $' + ctx.parsed.y.toLocaleString('en-US', {maximumFractionDigits: 0})
+          label: ctx => ' $' + ctx.parsed.y.toLocaleString('en-US', {maximumFractionDigits: 0}) + ' (' + (ctx.parsed.y / REV_TOTAL * 100).toFixed(1) + '%)'
         }
       },
       datalabels: {
         anchor: 'end',
         align: 'end',
         rotation: -45,
-        formatter: v => '$' + (v >= 1e6 ? (v/1e6).toFixed(1) + 'M' : (v/1e3).toFixed(0) + 'K'),
+        formatter: v => (v / REV_TOTAL * 100).toFixed(1) + '%',
         font: { size: 10, weight: '600' },
         color: '#1e293b'
       }
@@ -333,21 +349,27 @@ new Chart(document.getElementById('barChart'), {
       y: {
         grid: { color: '#e2e8f0' },
         ticks: {
-          callback: v => '$' + (v >= 1e6 ? (v/1e6).toFixed(0) + 'M' : (v/1e3).toFixed(0) + 'K')
+          callback: v => (v / REV_TOTAL * 100).toFixed(0) + '%'
         }
       }
     }
   }
 });
 
-/* ── Units by Brand (Doughnut) ── */
+/* ── Units by Brand (Doughnut) — sorted by units desc ── */
+const UNIT_TOTAL = UNITS.reduce((a,b) => a+b, 0);
+const sortIdx = LABELS.map((_,i) => i).sort((a,b) => UNITS[b] - UNITS[a]);
+const PIE_LABELS = sortIdx.map(i => LABELS[i]);
+const PIE_UNITS  = sortIdx.map(i => UNITS[i]);
+const PIE_COLORS = sortIdx.map(i => COLORS[i]);
+
 new Chart(document.getElementById('pieChart'), {
   type: 'doughnut',
   data: {
-    labels: LABELS,
+    labels: PIE_LABELS,
     datasets: [{
-      data: UNITS,
-      backgroundColor: COLORS,
+      data: PIE_UNITS,
+      backgroundColor: PIE_COLORS,
       borderWidth: 2,
       borderColor: '#fff'
     }]
@@ -361,33 +383,27 @@ new Chart(document.getElementById('pieChart'), {
         position: 'bottom',
         labels: {
           font: { size: 10 }, padding: 8, boxWidth: 10, boxHeight: 10,
-          generateLabels: chart => {
-            const total = UNITS.reduce((a,b) => a+b, 0);
-            return chart.data.labels.map((label, i) => ({
-              text: label + '  ' + (UNITS[i] / total * 100).toFixed(1) + '%',
-              fillStyle: COLORS[i],
-              strokeStyle: COLORS[i],
-              lineWidth: 0,
-              index: i,
-              hidden: false
-            }));
-          }
+          generateLabels: () => PIE_LABELS.map((label, i) => ({
+            text: label + '  ' + (PIE_UNITS[i] / UNIT_TOTAL * 100).toFixed(1) + '%',
+            fillStyle: PIE_COLORS[i],
+            strokeStyle: PIE_COLORS[i],
+            lineWidth: 0,
+            index: i,
+            hidden: false
+          }))
         }
       },
       tooltip: {
         callbacks: {
           label: ctx => {
-            const pct = (ctx.parsed / UNITS.reduce((a,b)=>a+b,0) * 100).toFixed(1);
+            const pct = (ctx.parsed / UNIT_TOTAL * 100).toFixed(1);
             return ' ' + ctx.parsed.toLocaleString() + ' units (' + pct + '%)';
           }
         }
       },
       datalabels: {
-        display: ctx => ctx.dataIndex < 3,
-        formatter: v => {
-          const pct = (v / UNITS.reduce((a,b)=>a+b,0) * 100).toFixed(1);
-          return pct + '%';
-        },
+        display: ctx => (PIE_UNITS[ctx.dataIndex] / UNIT_TOTAL) >= 0.05,
+        formatter: v => (v / UNIT_TOTAL * 100).toFixed(1) + '%',
         color: '#fff',
         font: { size: 11, weight: '700' }
       }
@@ -443,6 +459,35 @@ new Chart(document.getElementById('seasonChart'), {
       }
     }
   }
+});
+
+/* ── Table sorting ── */
+document.querySelectorAll('th.sortable').forEach(th => {
+  th.addEventListener('click', () => {
+    const table = th.closest('table');
+    const tbody = table.querySelector('tbody');
+    const colIdx = parseInt(th.dataset.col);
+    const rows = Array.from(tbody.querySelectorAll('tr:not(.total-row)'));
+    const isDesc = th.classList.contains('desc');
+    const newDir = isDesc ? 'asc' : 'desc';
+
+    // Reset all sortable headers
+    table.querySelectorAll('th.sortable').forEach(h => h.classList.remove('asc','desc'));
+    th.classList.add(newDir);
+
+    rows.sort((a, b) => {
+      const aVal = parseFloat(a.cells[colIdx].textContent.replace(/[$,%,×,\s]/g,'').replace(/,/g,'')) || 0;
+      const bVal = parseFloat(b.cells[colIdx].textContent.replace(/[$,%,×,\s]/g,'').replace(/,/g,'')) || 0;
+      return newDir === 'desc' ? bVal - aVal : aVal - bVal;
+    });
+
+    // Re-number ranks and re-insert
+    const totalRow = tbody.querySelector('.total-row');
+    rows.forEach((row, i) => {
+      row.cells[0].textContent = i + 1;
+      tbody.insertBefore(row, totalRow);
+    });
+  });
 });
 </script>
 </body>
